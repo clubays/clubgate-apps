@@ -20,6 +20,25 @@ export default function FundPage({ session, version, fundRecords }) {
   const currentDate = formatDate(new Date());
   const tone = (n) => (n > 0 ? "text-emerald-700" : "text-rose-700");
 
+  const contributions = {};
+  displayRecords.forEach((r) =>
+    r.entries.forEach((e) => {
+      if (e.amount > 0) {
+        const c = (contributions[e.title] ||= {
+          name: e.title,
+          total: 0,
+          count: 0,
+        });
+        c.total += e.amount;
+        c.count += 1;
+      }
+    }),
+  );
+  const contributors = Object.values(contributions).sort(
+    (a, b) => b.total - a.total,
+  );
+  const totalContributed = contributors.reduce((s, c) => s + c.total, 0);
+
   const handlePrint = () => window.print();
 
   return (
@@ -79,6 +98,34 @@ export default function FundPage({ session, version, fundRecords }) {
             >
               <QrCode className="h-3.5 w-3.5" />
             </button>
+          </div>
+        </section>
+
+        {/* Contributions by member */}
+        <section className="border-b border-stone-300 px-5 py-3 text-[11px] print:break-inside-avoid">
+          <p className="mb-1.5 font-medium text-stone-600">
+            Contributions by member
+          </p>
+          <ul className="space-y-0.5">
+            {contributors.map((c) => (
+              <li key={c.name} className="flex justify-between gap-4">
+                <span className="text-stone-800">
+                  {c.name}
+                  <span className="ml-1.5 text-stone-400">
+                    ({c.count} {c.count === 1 ? "payment" : "payments"})
+                  </span>
+                </span>
+                <span className="font-mono tabular-nums text-emerald-700">
+                  ₹{c.total}/-
+                </span>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-1.5 flex justify-between gap-4 border-t border-stone-300 pt-1.5 font-medium text-stone-800">
+            <span>Total contributed</span>
+            <span className="font-mono tabular-nums">
+              ₹{totalContributed}/-
+            </span>
           </div>
         </section>
 

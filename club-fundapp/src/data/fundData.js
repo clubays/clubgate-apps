@@ -1,4 +1,87 @@
 export const fundRecords2627 = [
+  // november
+  {
+    date: "2026-11-26",
+    entries: [
+      { title: "Gobinda Chandra", amount: 130 },
+      { title: "Pritam Ghosh", amount: 100 },
+      { title: "Sadik Mandal", amount: 100 },
+      { title: "Jakir Mandal", amount: 65 },
+      { title: "Guru Ball * 3pcs", amount: -195 },
+    ],
+    notes: {
+      title: "Exp.",
+      description:
+        "Three balls are bought. Sadik and Pritam have paid in cash.",
+    },
+  },
+  {
+    date: "2026-11-25",
+    entries: [
+      { title: "Dibakar Ghosh", amount: 65 },
+      { title: "Guru Ball * 1pcs", amount: -65 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
+  {
+    date: "2026-11-17",
+    entries: [
+      { title: "Rakibul Mandal", amount: 130 },
+      { title: "Guru Ball * 2pcs", amount: -130 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "Two balls are bought.",
+    },
+  },
+  {
+    date: "2026-11-12",
+    entries: [
+      { title: "Ajanur Khan", amount: 65 },
+      { title: "Guru Ball * 1pcs", amount: -65 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
+  {
+    date: "2026-11-09",
+    entries: [
+      { title: "Jayanta Mandal", amount: 65 },
+      { title: "Guru Ball * 1pcs", amount: -65 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
+  {
+    date: "2026-11-07",
+    entries: [
+      { title: "Gobinda Chandra", amount: 65 },
+      { title: "Guru Ball * 1pcs", amount: -65 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
+  {
+    date: "2026-11-03",
+    entries: [
+      { title: "Sandip Pal", amount: 65 },
+      { title: "Guru Ball * 1pcs", amount: -65 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
+
   // october
   {
     date: "2026-10-27",
@@ -11,18 +94,6 @@ export const fundRecords2627 = [
       description: "Two balls are bought.",
     },
   },
-  // november
-  {
-    date: "2026-11-03",
-    entries: [
-      { title: "Sandip Pal", amount: 65 },
-      { title: "Guru Ball * 1pcs", amount: -65 },
-    ],
-    notes: {
-      title: "Exp.",
-      description: "One ball is bought.",
-    },
-  },
 ];
 
 export const fundRecords2526 = [
@@ -31,6 +102,7 @@ export const fundRecords2526 = [
     entries: [
       { title: "Gobinda Chandra", amount: 100 },
       { title: "Rakibul Mandal", amount: 100 },
+      { title: "Guru Ball * 3pcs", amount: -195 },
     ],
   },
   {
@@ -155,7 +227,7 @@ export const fundRecords2526 = [
     date: "2025-12-08",
     entries: [
       { title: "Gobinda Chandra", amount: 1000 },
-      { title: "Rakibul", amount: 1000 },
+      { title: "Rakibul Mandal", amount: 1000 },
       { title: "Nakful League Advance", amount: -2000 },
     ],
   },
@@ -249,51 +321,3 @@ export const fundRecords2526 = [
     entries: [{ title: "Guru Ball (2pcs)", amount: -130 }],
   },
 ];
-
-// const fundRecords = [
-//   {
-//     date: "2025-11-12",
-//     entries: [{ title: "Gobinda Chandra", amount: 100 }],
-//     notes: {
-//       title: "donation",
-//       description: [
-//         { name: "Sandip Paul", amount: 110 },
-//         { name: "Gobinda Chandra", amount: 50 },
-//         { name: "Rakibul Mandal", amount: 40 },
-//       ],
-//     },
-//   },
-//   {
-//     date: "2024-01-01",
-//     entries: [
-//       { title: "Sandip Da", amount: 20 },
-//       { title: "Gobinda Chandra", amount: 20 },
-//       { title: "Sandip Da : Ball (1 pcs, Sixer)", amount: 0 },
-//     ],
-//   },
-//   {
-//     date: "2023-12-11",
-//     entries: [
-//       { title: "Gobinda Chandra", amount: 100 },
-//       { title: "Sukanta Mallick", amount: 100 },
-//     ],
-//     notes: {
-//       title: "remarks",
-//       description: "Both contributed after the first match win.",
-//     },
-//   },
-//   {
-//     date: "2023-12-14",
-//     entries: [
-//       { title: "Ball (1 pcs) + Grip", amount: -100 },
-//       { title: "Match Winning", amount: 120 },
-//     ],
-//   },
-//   {
-//     date: "2023-12-12",
-//     entries: [
-//       { title: "Gobinda Chandra", amount: 50 },
-//       { title: "Hasan Mandal", amount: 70 },
-//     ],
-//   },
-// ];
