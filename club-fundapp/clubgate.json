@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "id": "club-fundapp",
   "name": "Club Fundapp",
-  "version": "0.1.8",
+  "version": "0.1.7",
   "description": "A Clubays application, clubgate",
   "entry": "index.html",
   "scopes": ["user.read", "profile.read"]
