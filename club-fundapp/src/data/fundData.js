@@ -1,4 +1,32 @@
 export const fundRecords2627 = [
+  // december
+  {
+    date: "2026-12-07",
+    entries: [{ title: "Guru Ball * 2pcs", amount: -65 * 2 }],
+    notes: {
+      title: "Exp.",
+      description: "Two balls are bought (thru. Sandip Pal)",
+    },
+  },
+  {
+    date: "2026-12-04",
+    entries: [
+      { title: "Dibakar Ghosh", amount: 130 },
+      { title: "Guru Ball * 2pcs", amount: -65 * 2 },
+    ],
+    notes: {
+      title: "Exp.",
+      description: "Two balls are bought (by Dibakar Ghosh)",
+    },
+  },
+  {
+    date: "2026-12-03",
+    entries: [{ title: "Guru Ball * 1pcs", amount: -65 }],
+    notes: {
+      title: "Exp.",
+      description: "One ball is bought.",
+    },
+  },
   // november
   {
     date: "2026-11-26",
